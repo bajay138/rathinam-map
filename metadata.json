@@ -1,0 +1,6 @@
+{
+  "name": "Rathinam Campus 3D Explorer",
+  "description": "An interactive 3D virtual campus exploration, guided tour, and wayfinding platform for Rathinam Technical Campus using placeholder architectural geometry.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
